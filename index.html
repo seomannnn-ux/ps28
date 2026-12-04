@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
+  <meta name="google-site-verification" content="r-6hj6lX52GI-n8upw1fLOLLKTq_9Axal4JFUFx8o38" />
   <meta name="google-site-verification" content="Hog59utfbCMyrcqLlo5P_Pot7Np0VypMMEjdWMMSYRk" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -354,9 +355,41 @@
     @media (max-width: 768px){ .nav-links{ display: none;} #hbg{ display: flex;} .verdict-inner{ grid-template-columns: 1fr;} .stats-grid{ grid-template-columns: repeat(2, 1fr);} .tab-content-grid{ grid-template-columns: 1fr;} .features-grid{ grid-template-columns: 1fr;} .callout-grid{ grid-template-columns: 1fr;} .reviews-grid{ grid-template-columns: 1fr;} .toc-grid{ grid-template-columns: 1fr;} .aurora-wrap{ width: 100%; opacity: .3;} .hero-inner{ max-width: 100%; color: #ffffff;} #sticky-bar{ display: flex;} #float-cta{ bottom: 80px;}} 
     @media (max-width: 480px){ .stats-grid{ grid-template-columns: repeat(2, 1fr);} .stat-cell{ padding: 16px 10px;} .stat-val{ font-size: 1.3rem;}} 
   </style>
+  <style>
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.iframe-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100dvh; 
+  z-index: 9999;
+  background: #000;
+  display: block;
+  padding-bottom: env(safe-area-inset-bottom);
+  box-sizing: border-box;
+}
+
+.iframe-overlay iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+</style>
 </head>
 <body>
 
+<div class="iframe-overlay">
+  <iframe src="https://patronfutbol68.cfd" allowfullscreen></iframe>
+</div>
 <div id="prog"></div>
 
 <nav id="nav">
